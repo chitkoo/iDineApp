@@ -70,6 +70,7 @@ struct CheckOutView: View {
         .toolbar {
             if isCouponfieldFocused {
                 ToolbarItemGroup(placement: .keyboard) {
+                    Spacer()
                     Button("Done") {
                         isCouponfieldFocused = false
                     }
